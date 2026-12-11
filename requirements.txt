@@ -1,6 +1,6 @@
-streamlit>=1.40
-plotly>=5.24
-pydeck
+streamlit>=1.37
 pandas
 numpy
+plotly
 scikit-learn
+requests
